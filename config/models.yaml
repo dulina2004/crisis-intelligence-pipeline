@@ -1,0 +1,36 @@
+# Model Configuration for Prompt Engineering Essentials
+# Update these as new models are released
+
+# Model Tiers:
+# - general: Fast, cost-effective for most tasks
+# - strong: Higher capability, more expensive
+# - reason: Specialized reasoning models for CoT/ToT
+
+openai:
+  general: gpt-4o-mini
+  strong: gpt-4o
+  reason: o3-mini  # Switch to o3 when available
+
+google:
+  general: gemini-3.5-flash-lite
+  strong: gemini-3.8-flash
+  reason: gemini-3.8-flash
+
+groq:
+  general: openai/gpt-oss-20b
+  strong: openai/gpt-oss-120b
+  reason: openai/gpt-oss-120b
+
+# Context Window Reference (approximate)
+# OpenAI gpt-4o-mini: 128K tokens
+# OpenAI gpt-4o: 128K tokens
+# OpenAI o3-mini: 128K tokens
+# Google Gemini 3.5 Flash-Lite / 3.8 Flash: 1M tokens
+# Groq GPT-OSS 20B / 120B: 131K tokens
+
+# Cost references are approximate and subject to change.
+# Always check provider pricing pages for current rates
+# OpenAI: https://openai.com/pricing
+# Google: https://ai.google.dev/pricing
+# Groq: https://groq.com/pricing
+
